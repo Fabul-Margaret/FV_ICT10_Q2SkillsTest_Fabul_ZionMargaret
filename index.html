@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <title>School Club Information</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            margin: 0; padding: 0;
+        }
+
+        h1, h2 {
+            text-align: center;
+            margin-top: 20px;
+            color: #4CAF50;
+        }
+
+        label {
+            display: block;
+            text-align: center;
+            margin: 20px 0 10px;
+            font-size: 18px;
+        }
+
+        select, button {
+            display: block;
+            margin: 0 auto;
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        select {
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            width: 50%;
+            max-width: 300px;
+        }
+
+        button {
+            margin-top: 20px;
+            background-color: #4CAF50;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        #summary {
+            margin: 20px auto;
+            padding: 20px;
+            width: 80%;
+            max-width: 600px;
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        #summary h3 {
+            color: #4CAF50;
+        }
+    </style>
+</head>
+
+<body>
+
+<script type="py" src="main.py"></script>
+
+<h1>School Club Information</h1>
+<h2>Are you interested in partaking? Come and see our available clubs!</h2>
+
+<label for="clubs_sec">Choose a club:</label>
+<select id="clubs_sec">
+    <option value="">Choose A Club</option>
+    <option value="Social Science Club">Social Science Club</option>
+    <option value="Science Club">Science Club</option>
+    <option value="Communication Arts Club">Communication Arts Club</option>
+    <option value="Math Club">Math Club</option>
+    <option value="Volleyball Club">Volleyball Club</option>
+    <option value="Basketball Club">Basketball Club</option>
+</select>
+
+<button py-click="show_description()">Show Description</button>
+
+<div id="summary"></div>
+
+</body>
+</html>
